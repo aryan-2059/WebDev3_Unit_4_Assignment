@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "_id": "bad599897411024503566376",
+      "username": "aryan_hnji",
+      "email": "2501730347@krmu.edu.in",
+      "password": "$2b$10$y8ZysayIUMW58BsV76zKjORP.fFJ0oCP91USKOY8QEznE54KAnsqG",
+      "role": "user",
+      "createdAt": "2026-12-10T18:57:30.697Z"
+    }
+  ],
+  "notes": [
+    {
+      "_id": "28952667224c2e1f1bba7ba2",
+      "title": "Good Morning Pineapple hus hus hus",
+      "content": "Finally last assignment of Web Dev! DBMS bhi pdhna hai!",
+      "owner": "bad599897411024503566376",
+      "createdAt": "2026-12-10T19:03:18.440Z",
+      "updatedAt": "2026-12-10T19:03:18.440Z"
+    }
+  ]
+}
